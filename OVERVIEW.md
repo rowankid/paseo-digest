@@ -25,6 +25,11 @@ it. The real change belongs in Paseo's projection — see the issue referenced i
 
 Paseo 0.18.2 or later on both the daemon and the app.
 
+## Screenshots
+
+`assets/results.png` is the panel as rendered by the plugin's own `DigestView` component; the numbers
+come from a real daemon run. `assets/results-step.png` shows a step expanded after its on-demand fetch.
+
 ## Limits
 
 - Recent history only: the panel reads the last 60 projected items. Older turns appear when you

@@ -3,7 +3,10 @@
   "name": "Results only",
   "description": "A results-first view of an agent: prompts and replies, with every tool call reduced to one line. Opening a step fetches only that step, so a phone never downloads the whole transcript to read a chat.",
   "icon": "assets/icon.png",
-  "media": [],
+  "media": [
+    "assets/results.png",
+    "assets/results-step.png"
+  ],
   "requirements": {
     "paseo": ">=0.18.2"
   },

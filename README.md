@@ -9,6 +9,8 @@ Useful on a phone over the relay, where the full timeline is expensive to load.
 - Agent panel: **Results**
 - Workspace panel: **Results**, with an agent picker
 
+![The Results panel](assets/results.png)
+
 ## Why it exists
 
 Paseo's timeline payload carries every tool call and its full output. Reading a chat on a phone
