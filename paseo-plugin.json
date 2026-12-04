@@ -1,0 +1,16 @@
+{
+  "id": "paseo-digest",
+  "name": "Results only",
+  "description": "A results-first view of an agent: prompts and replies, with every tool call reduced to one line. Opening a step fetches only that step, so a phone never downloads the whole transcript to read a chat.",
+  "icon": "assets/icon.png",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.18.2"
+  },
+  "translations": {
+    "zh-CN": {
+      "name": "只看结果",
+      "description": "以结果为主的会话视图：只显示提问和回复，每个工具调用压成一行。点开某一步才单独取那一步，手机不用为了看一段对话而下载整份记录。"
+    }
+  }
+}
