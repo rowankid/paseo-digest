@@ -1,9 +1,12 @@
 import type { RpcInput, RpcOutput } from "@getpaseo/plugin";
-import type { PaseoApi } from "@getpaseo/client";
+import type { PluginHandlerContext } from "@getpaseo/plugin/server";
 import { digestReadRpc, digestStepRpc, type digestStepSchema } from "../shared/digest";
 import type { z } from "zod";
 
 type Step = z.infer<typeof digestStepSchema>;
+// The plugin SDK owns the daemon client type. Importing `@getpaseo/client` here would add a
+// runtime dependency the server bundle cannot resolve.
+type PaseoApi = PluginHandlerContext["paseo"];
 type AgentHandle = ReturnType<PaseoApi["agents"]["ref"]>;
 type TimelinePage = Awaited<ReturnType<AgentHandle["timeline"]["refetch"]>>;
 type Entry = TimelinePage["entries"][number];
